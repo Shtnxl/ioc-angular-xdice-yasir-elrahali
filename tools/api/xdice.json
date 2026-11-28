@@ -1,14 +1,1965 @@
 {
   "personajes": [
-    {"id":"pj-001","name":"  Thorin Piedrafuerte ","description":"Enano guerrero curtido en mil batallas","class":"fighter","subclass":"Champion","level":"5","created_at":"2026-09-12T10:30:00Z","alive":true},
-    {"id":"pj-002","name":"Elara Vientoclaro","description":"Maga elfa especialista en evocación","class":"WIZARD","subclass":"Evoker","level":"7","created_at":"2026-09-14T18:05:00Z","alive":true},
-    {"id":"pj-003","name":"Kael  Sombra","description":"","class":"Rogue","subclass":null,"level":3,"created_at":"2026-09-20T09:00:00Z"},
-    {"id":"pj-004","name":"Hermana Mirel","description":"Clériga de la luz, sanadora del grupo","class":" cleric ","subclass":"Life","level":"4","created_at":"2026-09-25T20:15:00Z","alive":false},
-    {"id":"pj-005","name":"Brakka la Roja","description":"Bárbara semiorca de las montañas","class":"Barbarian","subclass":"Berserker","level":"6","created_at":"2026-10-01T12:00:00Z","alive":true},
-    {"id":"pj-006","name":"Finn Cascabel","description":"Bardo halfling y mentiroso profesional","class":"bard","subclass":"Lore","level":2,"created_at":"2026-10-03","alive":true},
-    {"id":"pj-007","name":"Aldric Valmont","description":"Paladín caído en busca de redención","class":"PALADIN","subclass":"Vengeance","level":"8","created_at":"2026-10-08T16:40:00Z","alive":false},
-    {"id":"pj-008","name":"Syl","description":"Exploradora silvestre y rastreadora","class":"Ranger","subclass":"Hunter","level":"1","created_at":"2026-10-12T08:20:00Z"},
-    {"id":"pj-009","name":" Nyx Cenizas ","description":"Hechicera de linaje dracónico","class":"sorcerer","subclass":"Draconic","level":"5","created_at":"2026-10-18T22:10:00Z","alive":true},
-    {"id":"pj-010","name":"Ruwen Hojaverde","description":"  Druida guardián del bosque antiguo ","class":"Druid","subclass":"Moon","level":"3","created_at":"2026-10-22T11:00:00Z","alive":true}
-  ]
+    {
+      "id": "pj-001",
+      "name": "  Thorin Piedrafuerte ",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-002",
+      "name": "Elara Vientoclaro",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-003",
+      "name": "Kael  Sombra",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-004",
+      "name": "Hermana Mirel",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-005",
+      "name": "Brakka la Roja",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-006",
+      "name": "Finn Cascabel",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-007",
+      "name": "Aldric Valmont",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-008",
+      "name": "Syl",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-009",
+      "name": " Nyx Cenizas ",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-010",
+      "name": "Ruwen Hojaverde",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v1",
+      "name": "Thorin Piedrafuerte 2",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v2",
+      "name": "Elara Vientoclaro 3",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v3",
+      "name": "Kael  Sombra 4",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v4",
+      "name": "Hermana Mirel 5",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v5",
+      "name": "Brakka la Roja 6",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v6",
+      "name": "Finn Cascabel 7",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v7",
+      "name": "Aldric Valmont 8",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v8",
+      "name": "Syl 9",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v9",
+      "name": "Nyx Cenizas 10",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v10",
+      "name": "Ruwen Hojaverde 11",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v11",
+      "name": "Thorin Piedrafuerte 12",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v12",
+      "name": "Elara Vientoclaro 13",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v13",
+      "name": "Kael  Sombra 14",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v14",
+      "name": "Hermana Mirel 15",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v15",
+      "name": "Brakka la Roja 16",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v16",
+      "name": "Finn Cascabel 17",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v17",
+      "name": "Aldric Valmont 18",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v18",
+      "name": "Syl 19",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v19",
+      "name": "Nyx Cenizas 20",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v20",
+      "name": "Ruwen Hojaverde 21",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v21",
+      "name": "Thorin Piedrafuerte 22",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v22",
+      "name": "Elara Vientoclaro 23",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v23",
+      "name": "Kael  Sombra 24",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v24",
+      "name": "Hermana Mirel 25",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v25",
+      "name": "Brakka la Roja 26",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v26",
+      "name": "Finn Cascabel 27",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v27",
+      "name": "Aldric Valmont 28",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v28",
+      "name": "Syl 29",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v29",
+      "name": "Nyx Cenizas 30",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v30",
+      "name": "Ruwen Hojaverde 31",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v31",
+      "name": "Thorin Piedrafuerte 32",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v32",
+      "name": "Elara Vientoclaro 33",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v33",
+      "name": "Kael  Sombra 34",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v34",
+      "name": "Hermana Mirel 35",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v35",
+      "name": "Brakka la Roja 36",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v36",
+      "name": "Finn Cascabel 37",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v37",
+      "name": "Aldric Valmont 38",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v38",
+      "name": "Syl 39",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v39",
+      "name": "Nyx Cenizas 40",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v40",
+      "name": "Ruwen Hojaverde 41",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v41",
+      "name": "Thorin Piedrafuerte 42",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v42",
+      "name": "Elara Vientoclaro 43",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v43",
+      "name": "Kael  Sombra 44",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v44",
+      "name": "Hermana Mirel 45",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v45",
+      "name": "Brakka la Roja 46",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v46",
+      "name": "Finn Cascabel 47",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v47",
+      "name": "Aldric Valmont 48",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v48",
+      "name": "Syl 49",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v49",
+      "name": "Nyx Cenizas 50",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v50",
+      "name": "Ruwen Hojaverde 51",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v51",
+      "name": "Thorin Piedrafuerte 52",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v52",
+      "name": "Elara Vientoclaro 53",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v53",
+      "name": "Kael  Sombra 54",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v54",
+      "name": "Hermana Mirel 55",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v55",
+      "name": "Brakka la Roja 56",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v56",
+      "name": "Finn Cascabel 57",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v57",
+      "name": "Aldric Valmont 58",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v58",
+      "name": "Syl 59",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v59",
+      "name": "Nyx Cenizas 60",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v60",
+      "name": "Ruwen Hojaverde 61",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v61",
+      "name": "Thorin Piedrafuerte 62",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v62",
+      "name": "Elara Vientoclaro 63",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v63",
+      "name": "Kael  Sombra 64",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v64",
+      "name": "Hermana Mirel 65",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v65",
+      "name": "Brakka la Roja 66",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v66",
+      "name": "Finn Cascabel 67",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v67",
+      "name": "Aldric Valmont 68",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v68",
+      "name": "Syl 69",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v69",
+      "name": "Nyx Cenizas 70",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v70",
+      "name": "Ruwen Hojaverde 71",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v71",
+      "name": "Thorin Piedrafuerte 72",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v72",
+      "name": "Elara Vientoclaro 73",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v73",
+      "name": "Kael  Sombra 74",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v74",
+      "name": "Hermana Mirel 75",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v75",
+      "name": "Brakka la Roja 76",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v76",
+      "name": "Finn Cascabel 77",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v77",
+      "name": "Aldric Valmont 78",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v78",
+      "name": "Syl 79",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v79",
+      "name": "Nyx Cenizas 80",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v80",
+      "name": "Ruwen Hojaverde 81",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v81",
+      "name": "Thorin Piedrafuerte 82",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v82",
+      "name": "Elara Vientoclaro 83",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v83",
+      "name": "Kael  Sombra 84",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v84",
+      "name": "Hermana Mirel 85",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v85",
+      "name": "Brakka la Roja 86",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v86",
+      "name": "Finn Cascabel 87",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v87",
+      "name": "Aldric Valmont 88",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v88",
+      "name": "Syl 89",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v89",
+      "name": "Nyx Cenizas 90",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v90",
+      "name": "Ruwen Hojaverde 91",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v91",
+      "name": "Thorin Piedrafuerte 92",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v92",
+      "name": "Elara Vientoclaro 93",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v93",
+      "name": "Kael  Sombra 94",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v94",
+      "name": "Hermana Mirel 95",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v95",
+      "name": "Brakka la Roja 96",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v96",
+      "name": "Finn Cascabel 97",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v97",
+      "name": "Aldric Valmont 98",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v98",
+      "name": "Syl 99",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v99",
+      "name": "Nyx Cenizas 100",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v100",
+      "name": "Ruwen Hojaverde 101",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v101",
+      "name": "Thorin Piedrafuerte 102",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v102",
+      "name": "Elara Vientoclaro 103",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v103",
+      "name": "Kael  Sombra 104",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v104",
+      "name": "Hermana Mirel 105",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v105",
+      "name": "Brakka la Roja 106",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v106",
+      "name": "Finn Cascabel 107",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v107",
+      "name": "Aldric Valmont 108",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v108",
+      "name": "Syl 109",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v109",
+      "name": "Nyx Cenizas 110",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v110",
+      "name": "Ruwen Hojaverde 111",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v111",
+      "name": "Thorin Piedrafuerte 112",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v112",
+      "name": "Elara Vientoclaro 113",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v113",
+      "name": "Kael  Sombra 114",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v114",
+      "name": "Hermana Mirel 115",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v115",
+      "name": "Brakka la Roja 116",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v116",
+      "name": "Finn Cascabel 117",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v117",
+      "name": "Aldric Valmont 118",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v118",
+      "name": "Syl 119",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v119",
+      "name": "Nyx Cenizas 120",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v120",
+      "name": "Ruwen Hojaverde 121",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v121",
+      "name": "Thorin Piedrafuerte 122",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v122",
+      "name": "Elara Vientoclaro 123",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v123",
+      "name": "Kael  Sombra 124",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v124",
+      "name": "Hermana Mirel 125",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v125",
+      "name": "Brakka la Roja 126",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v126",
+      "name": "Finn Cascabel 127",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v127",
+      "name": "Aldric Valmont 128",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v128",
+      "name": "Syl 129",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v129",
+      "name": "Nyx Cenizas 130",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v130",
+      "name": "Ruwen Hojaverde 131",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v131",
+      "name": "Thorin Piedrafuerte 132",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v132",
+      "name": "Elara Vientoclaro 133",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v133",
+      "name": "Kael  Sombra 134",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v134",
+      "name": "Hermana Mirel 135",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v135",
+      "name": "Brakka la Roja 136",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v136",
+      "name": "Finn Cascabel 137",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v137",
+      "name": "Aldric Valmont 138",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v138",
+      "name": "Syl 139",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v139",
+      "name": "Nyx Cenizas 140",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v140",
+      "name": "Ruwen Hojaverde 141",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v141",
+      "name": "Thorin Piedrafuerte 142",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v142",
+      "name": "Elara Vientoclaro 143",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v143",
+      "name": "Kael  Sombra 144",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v144",
+      "name": "Hermana Mirel 145",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v145",
+      "name": "Brakka la Roja 146",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v146",
+      "name": "Finn Cascabel 147",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v147",
+      "name": "Aldric Valmont 148",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v148",
+      "name": "Syl 149",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v149",
+      "name": "Nyx Cenizas 150",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v150",
+      "name": "Ruwen Hojaverde 151",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v151",
+      "name": "Thorin Piedrafuerte 152",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v152",
+      "name": "Elara Vientoclaro 153",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v153",
+      "name": "Kael  Sombra 154",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v154",
+      "name": "Hermana Mirel 155",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v155",
+      "name": "Brakka la Roja 156",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v156",
+      "name": "Finn Cascabel 157",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v157",
+      "name": "Aldric Valmont 158",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v158",
+      "name": "Syl 159",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v159",
+      "name": "Nyx Cenizas 160",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v160",
+      "name": "Ruwen Hojaverde 161",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v161",
+      "name": "Thorin Piedrafuerte 162",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v162",
+      "name": "Elara Vientoclaro 163",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v163",
+      "name": "Kael  Sombra 164",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v164",
+      "name": "Hermana Mirel 165",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v165",
+      "name": "Brakka la Roja 166",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v166",
+      "name": "Finn Cascabel 167",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v167",
+      "name": "Aldric Valmont 168",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v168",
+      "name": "Syl 169",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v169",
+      "name": "Nyx Cenizas 170",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v170",
+      "name": "Ruwen Hojaverde 171",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v171",
+      "name": "Thorin Piedrafuerte 172",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v172",
+      "name": "Elara Vientoclaro 173",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v173",
+      "name": "Kael  Sombra 174",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v174",
+      "name": "Hermana Mirel 175",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v175",
+      "name": "Brakka la Roja 176",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v176",
+      "name": "Finn Cascabel 177",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v177",
+      "name": "Aldric Valmont 178",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v178",
+      "name": "Syl 179",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v179",
+      "name": "Nyx Cenizas 180",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v180",
+      "name": "Ruwen Hojaverde 181",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v181",
+      "name": "Thorin Piedrafuerte 182",
+      "description": "Enano guerrero curtido en mil batallas",
+      "class": "fighter",
+      "subclass": "Champion",
+      "level": "5",
+      "created_at": "2026-09-12T10:30:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v182",
+      "name": "Elara Vientoclaro 183",
+      "description": "Maga elfa especialista en evocación",
+      "class": "WIZARD",
+      "subclass": "Evoker",
+      "level": "7",
+      "created_at": "2026-09-14T18:05:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v183",
+      "name": "Kael  Sombra 184",
+      "description": "",
+      "class": "Rogue",
+      "subclass": null,
+      "level": 3,
+      "created_at": "2026-09-20T09:00:00Z"
+    },
+    {
+      "id": "pj-v184",
+      "name": "Hermana Mirel 185",
+      "description": "Clériga de la luz, sanadora del grupo",
+      "class": " cleric ",
+      "subclass": "Life",
+      "level": "4",
+      "created_at": "2026-09-25T20:15:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v185",
+      "name": "Brakka la Roja 186",
+      "description": "Bárbara semiorca de las montañas",
+      "class": "Barbarian",
+      "subclass": "Berserker",
+      "level": "6",
+      "created_at": "2026-10-01T12:00:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v186",
+      "name": "Finn Cascabel 187",
+      "description": "Bardo halfling y mentiroso profesional",
+      "class": "bard",
+      "subclass": "Lore",
+      "level": 2,
+      "created_at": "2026-10-03",
+      "alive": true
+    },
+    {
+      "id": "pj-v187",
+      "name": "Aldric Valmont 188",
+      "description": "Paladín caído en busca de redención",
+      "class": "PALADIN",
+      "subclass": "Vengeance",
+      "level": "8",
+      "created_at": "2026-10-08T16:40:00Z",
+      "alive": false
+    },
+    {
+      "id": "pj-v188",
+      "name": "Syl 189",
+      "description": "Exploradora silvestre y rastreadora",
+      "class": "Ranger",
+      "subclass": "Hunter",
+      "level": "1",
+      "created_at": "2026-10-12T08:20:00Z"
+    },
+    {
+      "id": "pj-v189",
+      "name": "Nyx Cenizas 190",
+      "description": "Hechicera de linaje dracónico",
+      "class": "sorcerer",
+      "subclass": "Draconic",
+      "level": "5",
+      "created_at": "2026-10-18T22:10:00Z",
+      "alive": true
+    },
+    {
+      "id": "pj-v190",
+      "name": "Ruwen Hojaverde 191",
+      "description": "  Druida guardián del bosque antiguo ",
+      "class": "Druid",
+      "subclass": "Moon",
+      "level": "3",
+      "created_at": "2026-10-22T11:00:00Z",
+      "alive": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

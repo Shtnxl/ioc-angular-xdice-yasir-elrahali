@@ -7,9 +7,10 @@ import { PersonajeLista } from '../../components/personaje-lista/personaje-lista
 import { Filtros } from '../../models/filtros.model';
 import { Personaje } from '../../models/personaje.model';
 import { PersonajesService } from '../../services/personajes.service';
+import { CatalogStats } from '../../components/catalog-stats/catalog-stats.component';
 
 @Component({
-  imports: [FiltrosPersonajes, PersonajeLista],
+  imports: [CatalogStats, FiltrosPersonajes, PersonajeLista],
   selector: 'app-catalog-page',
   styleUrl: './catalog-page.component.scss',
   templateUrl: './catalog-page.component.html',

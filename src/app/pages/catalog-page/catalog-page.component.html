@@ -22,6 +22,13 @@
     </p>
     @if (personajes().length > 0) {
       <app-personaje-lista [personajes]="personajes()" (seleccionar)="onSeleccionar($event)" />
+      @defer (on viewport) {
+        <app-catalog-stats [characters]="personajes()" />
+      } @placeholder {
+        <p class="vacio">Las estadísticas se cargan al llegar a esta sección.</p>
+      } @loading (minimum 300ms) {
+        <p class="vacio" role="status">Cargando estadísticas…</p>
+      }
     } @else {
       <p class="vacio" role="status">No hay ningún personaje que coincida con los filtros.</p>
     }

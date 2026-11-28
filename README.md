@@ -62,33 +62,96 @@ EAC3 (Unidad 3, servicios, HTTP y formularios reactivos) hecha en la rama `ra3-s
 - Formulario de búsqueda reactivo con validador síncrono, validador asíncrono con debounce, mensajes de error, botón de limpiar e historial en `localStorage`. Detalles en `docs/formularis.md`.
 - Banner de error con botón "Reintentar" cuando la API no responde.
 
+## Estat de l'EAC4
+EAC4 (Unidad 4, navegación, arquitectura y optimización), en la rama `ra4-navegacio`.
+
+### Comandos
+
+    npm install
+    npm run api                      # API local, en una terminal
+    ng serve                         # aplicación, en otra terminal
+    npm test -- --watch=false
+    npm run build -- --named-chunks
+
+### Mapa de rutas
+
+| Ruta | Componente o sección | Observaciones |
+|---|---|---|
+| `/` | Redirección | Lleva a `/personajes` |
+| `/personajes` | `CatalogPage` | Búsqueda y filtro con `texto` y `clase` |
+| `/personajes/:id` | `DetailPage` | Pestañas con `tab` |
+| `/acerca` | `AboutPage` | Información de la aplicación |
+| `/login` | `LoginPage` | Admite `returnUrl` |
+| `/gestion` | `GESTION_ROUTES` | Protegida y cargada con `loadChildren` |
+| `/gestion/nuevo` | `NewCharacterPage` | Protegida |
+| `**` | Redirección | Lleva a `/personajes` |
+
+### Ruta protegida
+
+`authGuard` protege `/gestion` y sus rutas hijas. Sin sesión, redirige a `/login` y guarda el destino en `returnUrl`.
+
+Credenciales de prueba: usuario `master`, contraseña `xdice123`. La autenticación es simulada y no ofrece seguridad real.
+
+### Decisiones de rendimiento
+
+- **Carga diferida:** las páginas usan `loadComponent` y la sección de gestión usa `loadChildren`.
+- **Precarga:** `PreloadAllModules` descarga las rutas diferidas en segundo plano.
+- **OnPush:** declarado en `PersonajeLista` y `PersonajeTarjeta`. Sus datos de entrada cambian por referencia.
+- **Virtualización:** `PersonajeLista` utiliza Angular CDK con filas de 220 px. En la prueba, con 200 personajes, había 5 tarjetas en el DOM. La lista pasa a una sola columna.
+- **`@defer`:** las estadísticas por clase (`CatalogStats`) se cargan cuando su sección entra en la zona visible. En pantallas altas pueden cargarse al abrir el catálogo.
+
+### Resultado del build
+
+| Medida | Tamaño | Transferencia estimada |
+|---|---|---|
+| Carga inicial | 309,05 kB | 86,21 kB |
+
+| Chunk diferido | Tamaño |
+|---|---|
+| Sin nombre (`chunk-BF9HfG9-`) | 44,27 kB |
+| `catalog-page-component` | 36,56 kB |
+| `detail-page-component` | 3,09 kB |
+| Sin nombre (`chunk-Dm7SZZUi`) | 2,47 kB |
+| `login-page-component` | 2,03 kB |
+| `new-character-page-component` | 921 bytes |
+| `catalog-stats-component` | 869 bytes |
+| `about-page-component` | 586 bytes |
+| `gestion-routes` | 265 bytes |
+
+Respecto al build anterior a CDK y las estadísticas, la carga inicial pasa de 284,21 kB a 309,05 kB.
+
 ## API local
 - Fichero de datos: `tools/api/xdice.json`
 - Puerto: 4301
 - URL base: `http://localhost:4301`
 - Endpoint: `http://localhost:4301/personajes`
 
+Para probar la lista virtualizada en la EAC4, los datos se han ampliado a 200 personajes (10 originales y 190 copias numeradas).
+
 ## Servicios
 | Servicio | Fichero | Qué hace |
 |---|---|---|
 | `PersonajesService` | `services/personajes.service.ts` | Peticiones a la API, estado y reintento |
 | `HistorialBusquedasService` | `services/historial-busquedas.service.ts` | Historial de búsquedas en `localStorage` |
+| `AuthService` | `services/auth.service.ts` | Sesión simulada |
 
 ## Documentación técnica
 - `docs/models.md`: modelos y adaptador
 - `docs/serveis.md`: servicios
 - `docs/formularis.md`: formulario y validaciones
+- `docs/navegacio.md`: navegación y arquitectura
 
 ## Rama
-`ra3-serveis`: https://github.com/Shtnxl/ioc-angular-xdice-yasir-elrahali/tree/ra3-serveis
+`ra4-navegacio`: https://github.com/Shtnxl/ioc-angular-xdice-yasir-elrahali/tree/ra4-navegacio
 
 ## Componentes creados
 | Componente | Fichero | Qué hace |
 |---|---|---|
-| `PersonajeLista` | `personaje-lista.component.ts` | Pinta una tarjeta por personaje y reenvía la selección |
+| `PersonajeLista` | `personaje-lista.component.ts` | Muestra las tarjetas en una lista virtualizada y reenvía la selección |
 | `PersonajeTarjeta` | `personaje-tarjeta.component.ts` | Resume un personaje y avisa al pulsar |
 | `EtiquetaClase` | `etiqueta-clase.component.ts` | Muestra la clase como distintivo |
 | `FiltrosPersonajes` | `filtros-personajes.component.ts` | Formulario reactivo de búsqueda con validadores e historial |
+| `CatalogStats` | `catalog-stats.component.ts` | Muestra el número de personajes por clase |
 
 ## Enllaç del repositori
 https://github.com/Shtnxl/ioc-angular-xdice-yasir-elrahali

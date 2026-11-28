@@ -1,8 +1,8 @@
-<section class="lista">
-  @for (p of personajes; track p.id) {
+<cdk-virtual-scroll-viewport class="lista" [itemSize]="220">
+  <div class="fila" *cdkVirtualFor="let p of personajes; trackBy: trackById">
     <app-personaje-tarjeta
       [personaje]="p"
       [seleccionada]="p.id === idSeleccionado"
       (seleccionar)="seleccionar.emit($event)" />
-  }
-</section>
+  </div>
+</cdk-virtual-scroll-viewport>

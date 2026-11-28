@@ -1,0 +1,8 @@
+<section aria-labelledby="stats-title">
+  <h3 id="stats-title">Personajes por clase</h3>
+  <ul>
+    @for (item of countByClass(); track item.name) {
+      <li>{{ item.name }}: {{ item.count }}</li>
+    }
+  </ul>
+</section>
