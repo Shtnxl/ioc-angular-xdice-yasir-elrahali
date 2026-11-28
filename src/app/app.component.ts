@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { filter, map } from 'rxjs';
+import { AuthService } from './services/auth.service';
 
 interface Crumb {
   label: string;
@@ -16,6 +17,7 @@ interface Crumb {
 })
 export class App {
   private readonly router = inject(Router);
+  readonly auth = inject(AuthService);
 
   public appName = 'Xdice';
 
@@ -26,6 +28,11 @@ export class App {
     ),
     { initialValue: [] as Crumb[] },
   );
+
+  onLogout(): void {
+    this.auth.logout();
+    this.router.navigate(['/personajes']);
+  }
 
   onSkip(event: Event, target: HTMLElement): void {
     event.preventDefault();

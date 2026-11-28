@@ -6,7 +6,11 @@
     <a routerLink="/personajes" routerLinkActive="activo" ariaCurrentWhenActive="page">Catálogo</a>
     <a routerLink="/acerca" routerLinkActive="activo" ariaCurrentWhenActive="page">Acerca de</a>
     <a routerLink="/gestion" routerLinkActive="activo" ariaCurrentWhenActive="page">Gestión</a>
-    <a routerLink="/login" routerLinkActive="activo" ariaCurrentWhenActive="page">Acceso</a>
+    @if (auth.isLoggedIn()) {
+      <button type="button" (click)="onLogout()">Cerrar sesión ({{ auth.user() }})</button>
+    } @else {
+      <a routerLink="/login" routerLinkActive="activo" ariaCurrentWhenActive="page">Acceso</a>
+    }
   </nav>
 </header>
 

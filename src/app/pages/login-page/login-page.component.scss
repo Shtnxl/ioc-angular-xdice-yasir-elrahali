@@ -1,0 +1,15 @@
+.login {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 20rem;
+}
+
+.login input,
+.login button {
+  padding: 0.5rem;
+}
+
+.error {
+  color: #b00020;
+}

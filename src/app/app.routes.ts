@@ -1,4 +1,5 @@
 import { Routes } from '@angular/router';
+import { authGuard } from './guards/auth.guard';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'personajes', pathMatch: 'full' },
@@ -35,6 +36,7 @@ export const routes: Routes = [
   },
   {
     path: 'gestion',
+    canActivate: [authGuard],
     loadChildren: () =>
       import('./features/gestion/gestion.routes').then((m) => m.GESTION_ROUTES),
     data: { breadcrumb: 'Gestión' },
