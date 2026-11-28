@@ -1,5 +1,7 @@
-import { Component, OnInit, inject } from '@angular/core';
-import { Router } from '@angular/router';
+import { Component, inject, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { ActivatedRoute, Router } from '@angular/router';
+import { map } from 'rxjs';
 import { FiltrosPersonajes } from '../../components/filtros-personajes/filtros-personajes.component';
 import { PersonajeLista } from '../../components/personaje-lista/personaje-lista.component';
 import { Filtros } from '../../models/filtros.model';
@@ -12,8 +14,9 @@ import { PersonajesService } from '../../services/personajes.service';
   styleUrl: './catalog-page.component.scss',
   templateUrl: './catalog-page.component.html',
 })
-export class CatalogPage implements OnInit {
+export class CatalogPage {
   private readonly servicio = inject(PersonajesService);
+  private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
 
   readonly personajes = this.servicio.personajes;
@@ -21,21 +24,36 @@ export class CatalogPage implements OnInit {
   readonly clases = this.servicio.clases;
   readonly estado = this.servicio.estado;
   readonly error = this.servicio.error;
+  readonly filters = signal<Filtros>({ texto: '', clase: '' });
 
-  ngOnInit(): void {
-    this.servicio.buscar({ texto: '', clase: '' });
+  constructor() {
+    this.route.queryParamMap
+      .pipe(
+        map((params): Filtros => ({
+          texto: params.get('texto') ?? '',
+          clase: params.get('clase') ?? '',
+        })),
+        takeUntilDestroyed(),
+      )
+      .subscribe((filters) => {
+        this.filters.set(filters);
+        this.servicio.buscar(filters);
+      });
   }
 
   onSeleccionar(p: Personaje): void {
-    this.router.navigate(['/personajes', p.id]);
+    this.router.navigate(['/personajes', p.id], { queryParams: { tab: 'detalle' } });
   }
 
   onApply(f: Filtros): void {
-    this.servicio.buscar(f);
+    this.router.navigate([], {
+      relativeTo: this.route,
+      queryParams: { texto: f.texto || null, clase: f.clase || null },
+    });
   }
 
   onReset(): void {
-    this.servicio.buscar({ texto: '', clase: '' });
+    this.onApply({ texto: '', clase: '' });
   }
 
   onReintentar(): void {

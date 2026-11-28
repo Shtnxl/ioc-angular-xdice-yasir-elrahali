@@ -80,6 +80,12 @@ export class PersonajesService {
     this.buscar(this.ultimaConsulta);
   }
 
+    getById(id: string): Observable<Personaje> {
+    return this.http
+      .get<PersonajeApi>(`${this.url}/${encodeURIComponent(id)}`)
+      .pipe(map(adaptarPersonajeApi));
+  }
+
   crear(nuevo: NuevoPersonaje): Observable<Personaje> {
     return this.http.post<PersonajeApi>(this.url, prepararPersonajeApi(nuevo)).pipe(
       map(adaptarPersonajeApi),

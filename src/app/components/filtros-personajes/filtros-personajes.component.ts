@@ -28,6 +28,10 @@ export class FiltrosPersonajes {
     clase: new FormControl('', { nonNullable: true }),
   });
 
+    @Input() set initialFilters(filters: Filtros) {
+    this.formulario.patchValue(filters);
+  }
+
   get texto() {
     return this.formulario.controls.texto;
   }

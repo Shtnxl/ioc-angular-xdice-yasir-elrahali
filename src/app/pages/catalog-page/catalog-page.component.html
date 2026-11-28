@@ -2,6 +2,7 @@
 
 <app-filtros-personajes
   [clases]="clases()"
+  [initialFilters]="filters()"
   (aplicar)="onApply($event)"
   (restablecer)="onReset()" />
 

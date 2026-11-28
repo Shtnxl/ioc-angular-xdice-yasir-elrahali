@@ -1,0 +1,16 @@
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tabs a {
+  padding: 0.5rem 1rem;
+  border-bottom: 3px solid transparent;
+  color: #1d4ed8;
+}
+
+.tabs a.activo {
+  border-bottom-color: #1d4ed8;
+  font-weight: 700;
+}

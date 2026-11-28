@@ -1,1 +1,36 @@
-<p>detail-page works!</p>
+<button type="button" (click)="onBack()">Volver al catálogo</button>
+
+@let current = state();
+
+@if (current.status === 'loading') {
+  <p role="status">Cargando personaje…</p>
+} @else if (current.status === 'error') {
+  <p role="alert">No se ha podido cargar el personaje.</p>
+} @else {
+  <h2>{{ current.character.nombre }}</h2>
+
+  <nav class="tabs" aria-label="Secciones del detalle">
+    <a [routerLink]="[]" [queryParams]="{ tab: 'detalle' }" queryParamsHandling="merge"
+      [class.activo]="tab() === 'detalle'">Detalle</a>
+    <a [routerLink]="[]" [queryParams]="{ tab: 'atributos' }" queryParamsHandling="merge"
+      [class.activo]="tab() === 'atributos'">Atributos</a>
+    <a [routerLink]="[]" [queryParams]="{ tab: 'fecha' }" queryParamsHandling="merge"
+      [class.activo]="tab() === 'fecha'">Fecha</a>
+  </nav>
+
+  @switch (tab()) {
+    @case ('detalle') {
+      <p>{{ current.character.descripcion }}</p>
+    }
+    @case ('atributos') {
+      <ul>
+        <li>Clase: {{ current.character.clase }}</li>
+        <li>Subclase: {{ current.character.subclase ?? 'Sin subclase' }}</li>
+        <li>Nivel: {{ current.character.nivel }}</li>
+      </ul>
+    }
+    @case ('fecha') {
+      <p>Creado el {{ current.character.fechaCreacion | date: 'dd/MM/yyyy' }}</p>
+    }
+  }
+}
