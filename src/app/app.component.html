@@ -1,63 +1,29 @@
-<a class="salto" href="#contenido">Saltar al contenido principal</a>
+<a class="salto" href="#contenido" (click)="onSkip($event, content)">Saltar al contenido principal</a>
 
-<main class="contenedor" id="contenido" tabindex="-1">
-  <section class="principal">
-    <h1>{{ appName }}</h1>
-    <p>Yasir El Rahali · Ficha interactiva para juegos de rol de mesa</p>
+<header class="cabecera">
+  <h1>{{ appName }}</h1>
+  <nav aria-label="Navegación principal">
+    <a routerLink="/personajes" routerLinkActive="activo" ariaCurrentWhenActive="page">Catálogo</a>
+    <a routerLink="/acerca" routerLinkActive="activo" ariaCurrentWhenActive="page">Acerca de</a>
+    <a routerLink="/gestion" routerLinkActive="activo" ariaCurrentWhenActive="page">Gestión</a>
+    <a routerLink="/login" routerLinkActive="activo" ariaCurrentWhenActive="page">Acceso</a>
+  </nav>
+</header>
 
-    <div class="tarjeta">
-      <h2>Datos del proyecto</h2>
-      <ul>
-        <li>Asignatura: Programació Avançada amb Angular</li>
-        <li>Unidad: 1 - Preparación del entorno</li>
-        <li>Angular: 22</li>
-      </ul>
-      <p>Projecte base llest</p>
-    </div>
-
-    <button type="button" (click)="onCrearEjemplo()">Crear personaje de ejemplo</button>
-
-    <app-filtros-personajes
-      [clases]="clases()"
-      (aplicar)="onApply($event)"
-      (restablecer)="onReset()" />
-
-    @switch (estado()) {
-      @case ('cargando') {
-        <p class="vacio" role="status">Cargando personajes…</p>
-      }
-    @case ('error') {
-      <div class="banner-error" role="alert">
-        <p>{{ error() }}</p>
-        <button type="button" (click)="onReintentar()">Reintentar</button>
-      </div>
-      }
-      @case ('exito') {
-        <p class="contador" role="status">
-          Mostrando {{ personajes().length }} de {{ total() }} personajes
-        </p>
-        @if (personajes().length > 0) {
-          <app-personaje-lista
-            [personajes]="personajes()"
-            [idSeleccionado]="seleccionado()?.id ?? null"
-            (seleccionar)="onSeleccionar($event)" />
+<nav class="migas" aria-label="Ruta de navegación">
+  <ol>
+    @for (crumb of crumbs(); track crumb.url) {
+      <li>
+        @if ($last) {
+          <span aria-current="page">{{ crumb.label }}</span>
         } @else {
-          <p class="vacio" role="status">No hay ningún personaje que coincida con los filtros.</p>
+          <a [routerLink]="crumb.url">{{ crumb.label }}</a>
         }
-      }
+      </li>
     }
-  </section>
+  </ol>
+</nav>
 
-  <aside class="detalle" aria-label="Detalle del personaje">
-    @if (seleccionado(); as sel) {
-      <h2>{{ sel.nombre }}</h2>
-      <p>{{ sel.clase }} · {{ sel.subclase }} · Nivel {{ sel.nivel }}</p>
-      <p>{{ sel.descripcion }}</p>
-      <p>Creado el {{ sel.fechaCreacion | date: 'dd/MM/yyyy' }}</p>
-    } @else {
-      <p>Selecciona un personaje para ver su detalle.</p>
-    }
-  </aside>
+<main class="contenedor" id="contenido" tabindex="-1" #content>
+  <router-outlet />
 </main>
-
-<router-outlet />

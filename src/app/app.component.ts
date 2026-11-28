@@ -1,55 +1,58 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
-import { DatePipe } from '@angular/common';
-import { RouterOutlet } from '@angular/router';
-import { Personaje } from './models/personaje.model';
-import { Filtros } from './models/filtros.model';
-import { PersonajesService } from './services/personajes.service';
-import { PersonajeLista } from './components/personaje-lista/personaje-lista.component';
-import { FiltrosPersonajes } from './components/filtros-personajes/filtros-personajes.component';
+import { Component, inject } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { filter, map } from 'rxjs';
+
+interface Crumb {
+  label: string;
+  url: string;
+}
 
 @Component({
-  imports: [RouterOutlet, PersonajeLista, FiltrosPersonajes, DatePipe],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive],
   selector: 'app-root',
   styleUrl: './app.component.scss',
   templateUrl: './app.component.html',
 })
-export class App implements OnInit {
-  private readonly servicio = inject(PersonajesService);
+export class App {
+  private readonly router = inject(Router);
 
-  protected readonly title = signal('ioc-angular-xdice-yasir-elrahali');
   public appName = 'Xdice';
 
-  readonly personajes = this.servicio.personajes;
-  readonly total = this.servicio.total;
-  readonly clases = this.servicio.clases;
-  readonly estado = this.servicio.estado;
-  readonly error = this.servicio.error;
-  readonly seleccionado = signal<Personaje | null>(null);
+  readonly crumbs = toSignal(
+    this.router.events.pipe(
+      filter((event) => event instanceof NavigationEnd),
+      map(() => this.buildCrumbs()),
+    ),
+    { initialValue: [] as Crumb[] },
+  );
 
-  ngOnInit(): void {
-    this.servicio.buscar({ texto: '', clase: '' });
+  onSkip(event: Event, target: HTMLElement): void {
+    event.preventDefault();
+    target.focus();
   }
 
-  onSeleccionar(p: Personaje): void {
-    this.seleccionado.set(p);
+  private buildCrumbs(): Crumb[] {
+    const crumbs: Crumb[] = [];
+    let route = this.router.routerState.snapshot.root;
+    let url = '';
+
+    while (route.firstChild) {
+      route = route.firstChild;
+      const segment = route.url.map((s) => s.path).join('/');
+      if (segment) {
+        url += `/${segment}`;
+      }
+
+      const data = route.routeConfig?.data;
+      if (data?.['parent']) {
+        crumbs.push(data['parent']);
+      }
+      if (data?.['breadcrumb']) {
+        crumbs.push({ label: data['breadcrumb'], url });
+      }
+    }
+
+    return crumbs;
   }
-
-  onApply(f: Filtros): void {
-    this.servicio.buscar(f);
-  }
-
-  onReset(): void {
-    this.servicio.buscar({ texto: '', clase: '' });
-  }
-
-  onReintentar(): void {
-    this.servicio.reintentar();
-  }
-
-  onCrearEjemplo(): void {
-  this.servicio
-    .crear({ nombre: 'Personaje de prueba', descripcion: 'Creado con POST', clase: 'Mago', nivel: 1 })
-    .subscribe();
-}
-
 }

@@ -1,0 +1,28 @@
+<h2>Catálogo</h2>
+
+<app-filtros-personajes
+  [clases]="clases()"
+  (aplicar)="onApply($event)"
+  (restablecer)="onReset()" />
+
+@switch (estado()) {
+  @case ('cargando') {
+    <p class="vacio" role="status">Cargando personajes…</p>
+  }
+  @case ('error') {
+    <div class="banner-error" role="alert">
+      <p>{{ error() }}</p>
+      <button type="button" (click)="onReintentar()">Reintentar</button>
+    </div>
+  }
+  @case ('exito') {
+    <p class="contador" role="status">
+      Mostrando {{ personajes().length }} de {{ total() }} personajes
+    </p>
+    @if (personajes().length > 0) {
+      <app-personaje-lista [personajes]="personajes()" (seleccionar)="onSeleccionar($event)" />
+    } @else {
+      <p class="vacio" role="status">No hay ningún personaje que coincida con los filtros.</p>
+    }
+  }
+}
